@@ -1,3 +1,7 @@
 /third_party/OpenStoryline/
 /third_party/remotion-skills/
 /third_party/premiere-pro-mcp/
+
+# Local handoff archives and the prepared sample they contain
+*交接包.zip
+/jobs/入夜/

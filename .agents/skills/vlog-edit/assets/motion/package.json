@@ -1,0 +1,20 @@
+{
+  "name": "vlog-motion",
+  "version": "1.0.0",
+  "scripts": {
+    "studio": "remotion studio",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "@fontsource/noto-serif-sc": "5.3.2",
+    "@remotion/cli": "4.0.548",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "typescript": "5.9.3"
+  },
+  "private": true
+}
